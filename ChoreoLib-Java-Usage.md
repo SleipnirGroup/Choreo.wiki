@@ -1,5 +1,5 @@
 ```java
-import com.choreo.lib;
+import com.choreo.lib.*;
 
 // do not include .traj extension when referencing the file name
 // this file should be in: "{deployDirectory}/choreo/"
