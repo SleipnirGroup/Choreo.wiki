@@ -1,6 +1,6 @@
-Install ChoreoLib to your robot project by copy pasting the following link:
+Install ChoreoLib to your robot project by copy pasting the following link into the vendor library installation dialog:
 
-`https://awesomeplayer165.github.io/ChoreoLib/ChoreoLib.json`
+`https://sleipnirgroup.github.io/ChoreoLib/dep/ChoreoLib.json`
 
 The installation method is the same as CTRE, PathPlanner, and more. Read more on Vendor Dependencies and their installation (VSCode —> install new library (online)) [here](https://docs.wpilib.org/en/stable/docs/software/vscode-overview/3rd-party-libraries.html#installing-libraries).
 
