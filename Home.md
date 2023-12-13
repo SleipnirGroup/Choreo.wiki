@@ -10,10 +10,12 @@ Main features of Choreo:
 - Robot-side vendor library installation
 - Holonomic mode allows robots to move freely from its rotation
 
-# Choreo GUI
+# **[[Getting Started]]**
+
+## Choreo GUI
 - [[Editing Paths]]
 - [[Controls & Shortcuts]]
 
-# ChoreoLib
+## ChoreoLib
 - [[ChoreoLib Installation]]
 - [[ChoreoLib Java Usage]]
