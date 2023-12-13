@@ -2,7 +2,7 @@
 
 ## Robot Config
 
-The trajectory optimizer depends upon the following user-specificed parameters, which are entered in the Robot Configuration panel. This helps the optimizer understand the robot's projected path very accurately.
+The trajectory optimizer depends upon the following user-specified parameters, which are entered in the Robot Configuration panel. This helps the optimizer understand the robot's projected path very accurately.
 
 - **Mass** [kg]: The mass of the robot with battery and bumpers
 - **MoI** [kg * m<sup>2</sup>]: The resistance to change in rotational velocity in response to a torque applied to the robot about the vertical axis
@@ -15,7 +15,7 @@ The trajectory optimizer depends upon the following user-specificed parameters, 
 
 <br>
 
-> Of course, more precision is always better. But after 2 decimals, you will most likely get deminishing returns.
+> Of course, more precision is always better. But after 2 decimals, you will most likely get diminishing returns.
 
 > Saving this file somewhere safe, like the root of a robot project, is highly recommended. This is so you can correlate that robot project to your robot's specifications, and thus your paths.
 
