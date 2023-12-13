@@ -15,7 +15,15 @@ The trajectory optimizer depends upon the following user-specified parameters, w
 
 <br>
 
-> Of course, more precision is always better. But after 2 decimals, you will most likely get diminishing returns.
+### Measuring moment of Inertia (MoI)
+The robot's rotational inertia has a significant impact on how quickly it can follow complex paths. For the best results, it is recommended to get as accurate an estimate of this parameter as possible. This can be accomplished via:
 
+- Faithful CAD loaded with mass properties
+- Physical experimentation
+- System Identification methods
+
+If none of these techniques are possible, a reasonable estimate of MoI would be mass * length * width / 6 based on the assumption of a rectangle of uniformly-distributed mass.
+
+> Of course, more precision is always better. But after 2 decimals, you will most likely get diminishing returns.
 > Saving this file somewhere safe, like the root of a robot project, is highly recommended. This is so you can correlate that robot project to your robot's specifications, and thus your paths.
 
